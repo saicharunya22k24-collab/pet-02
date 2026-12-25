@@ -4,6 +4,24 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [926a4eb] - 2026-12-25 20:40:13 IST
+
+- **Progression**: `120c796` --> `926a4eb`
+- **Old Commit Hash**: `120c796`
+- **New Commit Hash**: `926a4eb`
+- **Timestamp (IST)**: 2026-12-25 20:40:13 IST
+- **Commit Message**: fix: improve PWA manifest and service worker
+
+### Progression Summary
+Expanded the PWA manifest with description, identifier, scope, orientation, and categories.
+Updated the service worker cache, activation cleanup, and offline handling.
+
+### Keylogger Report
+No keylogger .log files are present in setup/keylogger/Windows/logs/.
+No keylogger activity could be compared with this commit.
+
+---
+
 ## [6b60aa8] - 2026-12-25 20:40:13 IST
 
 - **Progression**: `52d0293` --> `6b60aa8`
