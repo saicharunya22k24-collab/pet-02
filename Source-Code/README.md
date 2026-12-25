@@ -1,20 +1,11 @@
-# Source-Code/
+# PetHealth Passport
 
-The Flutter application lives here. All `flutter` commands run from this folder.
+This is a vanilla HTML/CSS/JavaScript PWA in `Source-Code`. It does not use Flutter.
 
-```powershell
-cd Source-Code
-flutter pub get
-flutter run -d chrome --web-port=8080
-flutter run            # Android device / emulator
-flutter build apk --release
-```
-
-## Starting a new project here
-
-If this folder is empty, scaffold the app in place:
+Open `index.html` directly in a browser, or serve the folder locally:
 
 ```powershell
-flutter create . --project-name <your_app> --org com.example --platforms=android,web
+python -m http.server 8080
 ```
 
+Then visit `http://localhost:8080`.

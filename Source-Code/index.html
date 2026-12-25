@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#315c52">
+  <title>PetHealth Passport</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">P</span><div><strong>PetHealth</strong><small>Passport</small></div></div>
+      <nav id="nav"></nav>
+      <div class="owner-card"><span class="avatar">OP</span><div><strong>Owner profile</strong><small>Local account</small></div></div>
+    </aside>
+    <main>
+      <header class="topbar"><button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button><div><small id="today"></small><h1 id="pageTitle">Dashboard</h1></div><button class="icon-btn" id="printBtn" title="Print passport">⇩</button></header>
+      <div id="app" class="content"></div>
+    </main>
+  </div>
+  <dialog id="petDialog">
+    <form id="petForm" method="dialog">
+      <div class="dialog-head"><h2 id="petDialogTitle">Add pet</h2><button type="button" class="icon-btn" data-close>×</button></div>
+      <input type="hidden" name="id">
+      <label>Pet name<input name="name" required></label>
+      <div class="form-grid"><label>Species<select name="species"><option>Dog</option><option>Cat</option><option>Other</option></select></label><label>Breed<input name="breed"></label></div>
+      <div class="form-grid"><label>Date of birth<input name="birthDate" type="date"></label><label>Microchip<input name="microchip"></label></div>
+      <label>Photo URL (optional)<input name="photo" type="url" placeholder="https://..."></label>
+      <div class="dialog-actions"><button type="button" class="btn secondary" data-close>Cancel</button><button class="btn">Save pet</button></div>
+    </form>
+  </dialog>
+  <dialog id="recordDialog">
+    <form id="recordForm" method="dialog">
+      <div class="dialog-head"><h2>Add health record</h2><button type="button" class="icon-btn" data-close>×</button></div>
+      <input type="hidden" name="petId">
+      <label>Record type<select name="type"><option>Vaccination</option><option>Deworming</option><option>Medical history</option><option>Allergy</option><option>Veterinary note</option></select></label>
+      <label>Title<input name="title" required></label>
+      <div class="form-grid"><label>Date<input name="date" type="date" required></label><label>Next due<input name="dueDate" type="date"></label></div>
+      <label>Notes<textarea name="notes" rows="3"></textarea></label>
+      <label>Attachment URL (optional)<input name="attachment" type="url"></label>
+      <div class="dialog-actions"><button type="button" class="btn secondary" data-close>Cancel</button><button class="btn">Save record</button></div>
+    </form>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
